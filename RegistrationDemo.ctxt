@@ -1,0 +1,6 @@
+#BlueJ class context
+comment0.target=RegistrationDemo
+comment0.text=\r\n\ Driver\ program\ for\ the\ Looney\ Tunes\ DMV.\r\n\ @author\ David\ A.\ Rivera\ Ortiz\r\n\ @version\ 1.0\r\n\ @since\ 2026-05-23\r\n
+comment1.params=args
+comment1.target=void\ main(java.lang.String[])
+numComments=2

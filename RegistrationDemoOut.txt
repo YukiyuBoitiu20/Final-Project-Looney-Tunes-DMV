@@ -1,0 +1,5 @@
+Enter the path to the registration.csv file: registration.csv
+Error: File not found.
+Enter the correct path to the registration.csv file: registration.csv
+Enter the path for the desired output file (e.g., output.txt): output.txt
+Processing complete. Output saved to: output.txt

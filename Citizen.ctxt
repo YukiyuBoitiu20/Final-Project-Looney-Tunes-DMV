@@ -1,0 +1,25 @@
+#BlueJ class context
+comment0.target=Citizen
+comment0.text=\r\n\ Represents\ a\ Citizen\ with\ a\ first\ and\ last\ name.\r\n\ @author\ David\ A.\ Rivera\ Ortiz\r\n\ @version\ 1.0\r\n\ @since\ 2026-05-23\r\n
+comment1.params=
+comment1.target=Citizen()
+comment1.text=\r\n\ Default\ constructor\ setting\ names\ to\ "No\ Name".\r\n\ \r\n
+comment2.params=inFirst\ inLast
+comment2.target=Citizen(java.lang.String,\ java.lang.String)
+comment2.text=\r\n\ Constructor\ accepting\ first\ and\ last\ name.\r\n\ \r\n\ @param\ inFirst\ The\ citizen's\ first\ name.\r\n\ @param\ inLast\ The\ citizen's\ last\ name.\r\n\ \r\n
+comment3.params=inFirst
+comment3.target=void\ setFirstName(java.lang.String)
+comment3.text=\r\n\ Sets\ the\ first\ name.\r\n\ \r\n\ @param\ inFirst\ The\ new\ first\ name.\r\n\ \r\n
+comment4.params=
+comment4.target=java.lang.String\ getFirstName()
+comment4.text=\r\n\ Gets\ the\ first\ name.\r\n\ \r\n\ @return\ The\ first\ name.\r\n\ \r\n
+comment5.params=inLast
+comment5.target=void\ setLastName(java.lang.String)
+comment5.text=\r\n\ Sets\ the\ last\ name.\r\n\ \r\n\ @param\ inLast\ The\ new\ last\ name.\r\n\ \r\n
+comment6.params=
+comment6.target=java.lang.String\ getLastName()
+comment6.text=\r\n\ Gets\ the\ last\ name.\r\n\ \r\n\ @return\ The\ last\ name\r\n\ \r\n
+comment7.params=
+comment7.target=java.lang.String\ toString()
+comment7.text=\r\n\ Returns\ a\ string\ representation\ of\ the\ Citizen.\r\n\ \r\n\ @return\ Formatted\ string\ with\ first\ name,\ space,\ and\ last\ name.\r\n\ \r\n
+numComments=8
